@@ -11,7 +11,7 @@
 
 [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31r4eu7hkv4ingk57x7aujwbcmfi&cover_image=true&theme=natemoo-re&show_offline=true&background_color=121212&interchange=true&profanity=false&bar_color=e38564&bar_color_cover=true)](https://github.com/kittinan/spotify-github-profile)
 
-![Alt text](https://spotify-recently-played-readme.vercel.app/api?user=31r4eu7hkv4ingk57x7aujwbcmfi)
+![Spotify recently played](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31r4eu7hkv4ingk57x7aujwbcmfi&duration=1&footer=wave&bg_color=1a3a32&text_color=dbdda9&artist_color=adce8c&meta_color=9fc983&accent_color=204b44&logo_color=204b44)
 
 
 𝐌𝐲 𝐬𝐩𝐨𝐭𝐢𝐟𝐲 𝐭𝐨 𝐚𝐧𝐲𝐨𝐧𝐞 𝐬𝐞𝐞 𝐰𝐡𝐚𝐭 𝐢 𝐥𝐢𝐬𝐭𝐞𝐧 𝐭𝐨𝐨! (𝐥𝐢𝐤𝐞𝐥𝐲 𝐢𝐭'𝐬 𝐝𝐨𝐜𝐭𝐨𝐫 𝐟𝐮𝐧𝐤𝐛𝐞𝐚𝐭 𝐥𝐦𝐚𝐨....)
