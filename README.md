@@ -11,12 +11,11 @@
 
 [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31r4eu7hkv4ingk57x7aujwbcmfi&cover_image=true&theme=natemoo-re&show_offline=true&background_color=121212&interchange=true&profanity=false&bar_color=e38564&bar_color_cover=true)](https://github.com/kittinan/spotify-github-profile)
 
-![Spotify recently played](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31r4eu7hkv4ingk57x7aujwbcmfi&duration=1&footer=wave&bg_color=1a3a32&text_color=dbdda9&artist_color=adce8c&meta_color=9fc983&accent_color=204b44&logo_color=204b44)
 
 
 𝐌𝐲 𝐬𝐩𝐨𝐭𝐢𝐟𝐲 𝐭𝐨 𝐚𝐧𝐲𝐨𝐧𝐞 𝐬𝐞𝐞 𝐰𝐡𝐚𝐭 𝐢 𝐥𝐢𝐬𝐭𝐞𝐧 𝐭𝐨𝐨! (𝐥𝐢𝐤𝐞𝐥𝐲 𝐢𝐭'𝐬 𝐝𝐨𝐜𝐭𝐨𝐫 𝐟𝐮𝐧𝐤𝐛𝐞𝐚𝐭 𝐥𝐦𝐚𝐨....)
 
-
+![Spotify recently played](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31r4eu7hkv4ingk57x7aujwbcmfi&duration=1&bg_color=1a3b33&text_color=e4dfae&artist_color=b8d192&meta_color=8ec584&accent_color=2a6860&logo_color=2a6860)
 
 
 <img width="2203" height="1289" alt="IMG_4405" src="https://github.com/user-attachments/assets/708d8b18-0b02-462c-8459-4a9c69175ce9" />
