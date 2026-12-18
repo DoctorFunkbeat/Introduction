@@ -32,7 +32,7 @@
 
 ｡ﾟ•┈୨♡୧┈• ｡ﾟ
 
-☆ 𝐇𝐞𝐥𝐥𝐨 𝐭𝐡𝐞𝐫𝐞! 𝐜𝐚𝐥𝐥 𝐦𝐞 ${{\color{B0A052}\normalsize{\textsf{𝐋𝐞𝐚𝐝𝐢𝐚}}}}$ ٫ ${{\color{2B4321}\normalsize{\textsf{𝐅𝐮𝐧𝐤𝐛𝐞𝐚𝐭}}}}$ ٫ ${{\color{9796DA}\normalsize{\textsf{𝐌𝐢𝐤ø𝐭ø}}}}$٫ ${{\color{5E6672}\normalsize{\textsf{𝐒𝐚𝐬𝐚𝐤𝐮𝐫𝐞}}}}$ ٫ ${{\color{9B712C}\normalsize{\textsf{𝐆𝐞𝐧𝐲𝐚𝐬}}}}$ ٫ ${{\color{BB727D}\normalsize{\textsf{𝐇𝐢𝐦𝐞}}}}$ 𝐎𝐫 ${{\color{72A3BB}\normalsize{\textsf{𝐏𝐮𝐩𝐩𝐲𝐩𝐢𝐥𝐥}}}}$ .
+☆ 𝐇𝐞𝐥𝐥𝐨 𝐭𝐡𝐞𝐫𝐞! 𝐜𝐚𝐥𝐥 𝐦𝐞 ${{\color{B0A052}\normalsize{\textsf{𝐋𝐞𝐚𝐝𝐢𝐚}}}}$ ٫ ${{\color{2B4321}\normalsize{\textsf{𝐅𝐮𝐧𝐤𝐛𝐞𝐚𝐭}}}}$ ٫ ${{\color{9796DA}\normalsize{\textsf{𝐌𝐢𝐤ø𝐭ø}}}}$٫ ${{\color{5E6672}\normalsize{\textsf{𝐒𝐚𝐬𝐚𝐤𝐮𝐫𝐞}}}}$ ٫ ${{\color{9B712C}\normalsize{\textsf{𝐆𝐞𝐧𝐲𝐚𝐬}}}}$ ٫ ${{\color{BB727D}\normalsize{\textsf{𝐇𝐢𝐦𝐞}}}}$ 𝐎𝐫 ${{\color{72A3BB}\normalsize{\textsf{𝐏𝐮𝐩𝐩𝐲𝐩𝐢𝐥𝐥}}}}$ . (*𝐭𝐲𝐩𝐞 𝐌𝐢𝐤𝐨𝐭𝐨 𝐰𝐢𝐭𝐡𝐨𝐮𝐭 𝐭𝐡𝐞 ø 𝐭𝐲*)
 
 
 ☆ 𝐇𝐞 . 𝐓𝐡𝐞𝐲 . 𝐈𝐭 . 𝐍𝐞𝐨𝐩𝐫𝐨𝐧𝐨𝐮𝐧𝐬 
