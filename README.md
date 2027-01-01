@@ -1,8 +1,7 @@
 <img width="689" height="559" alt="Untitled263_20251213192708" src="https://github.com/user-attachments/assets/e0c5f5a5-4a1a-4fa5-a44f-10a64be169d6" />
 
 
-[𝐀𝐥𝐭 𝐈𝐧𝐭𝐫𝐨! (𝐦𝐚𝐝𝐞 𝐛𝐲 𝐦𝐲 𝐡𝐞𝐚𝐝𝐦𝐚𝐭𝐞٫ 𝐋𝐞𝐚𝐝𝐢𝐚 <3)](https://github.com/Leadprincess/Introduction-for-Funkbeat)
-
+" 𝐌𝐚𝐲 𝐲𝐨𝐮 𝐟𝐢𝐧𝐝 𝐡𝐚𝐩𝐩𝐢𝐧𝐞𝐬𝐬! "
 
 ![D6739326-0973-4B3D-B8C8-9B7CA6C47BE3](https://github.com/user-attachments/assets/391bd43c-9b9e-44cf-ab2c-e87a86c1a391)
 
@@ -69,6 +68,8 @@
 
 -★ 𝐓𝐨𝐮𝐡𝐨𝐮 (✭)
 
+-★ 𝐍𝐍𝐃 𝐜𝐨𝐦𝐩𝐚𝐬𝐬 (✭)
+
 -★ 𝐄𝐞𝐯𝐞𝐞𝐥𝐮𝐭𝐢𝐨𝐧 𝐒𝐪𝐮𝐚𝐝 
 
 -★ 𝐌𝐢𝐥𝐢𝐭𝐚𝐫𝐲
@@ -92,8 +93,6 @@
 -★ 𝐎𝐬𝐡𝐢 𝐍𝐨 𝐊𝐨
 
 -★ 𝐏𝐨𝐤é𝐦𝐨𝐧
-
--★ 𝐂𝐨𝐨𝐤𝐢𝐞 𝐑𝐮𝐧 𝐊𝐢𝐧𝐝𝐠𝐨𝐦
 
 -★ 𝐏𝐡𝐢𝐠𝐡𝐭𝐢𝐧𝐠
 
@@ -343,18 +342,5 @@
 
 # 
 
-![IMG_2037](https://github.com/user-attachments/assets/8932296f-faa4-42d8-be48-abfe0aae18d3)
-![IMG_2038](https://github.com/user-attachments/assets/c44156f3-6501-401f-a49b-475a9ba00fb6)
-![IMG_2031](https://github.com/user-attachments/assets/f9d71d3d-36ff-45e9-b0c6-e22062b3deda)
-![IMG_2032](https://github.com/user-attachments/assets/f5ef771d-3017-4541-b8dd-d123d53284c0)
-![IMG_2033](https://github.com/user-attachments/assets/5c2f23c6-b120-49cf-9462-dc94730c96bf)
-![IMG_2054](https://github.com/user-attachments/assets/622d3c72-7649-4099-b072-e72209ed93cf)
-![IMG_2055](https://github.com/user-attachments/assets/eedad17d-0288-4a06-993a-9ca67f6213bf)
-<img width="88" height="31" alt="IMG_2056" src="https://github.com/user-attachments/assets/eae27989-ec87-4358-b84f-1e9b77eaae44" />
-![IMG_2052](https://github.com/user-attachments/assets/ea2c114b-7f76-4f6d-a3a3-24fa8565032a)
-![IMG_2053](https://github.com/user-attachments/assets/2db1e902-17bd-459b-a62f-ea898f275d19)
-![IMG_2104](https://github.com/user-attachments/assets/59caee48-ad7b-4172-9b97-6f04251ece5b)
-<img width="99" height="56" alt="IMG_2105" src="https://github.com/user-attachments/assets/56626251-ff6f-43c1-a27e-829ba79807aa" />
-![IMG_2106](https://github.com/user-attachments/assets/41c2e09c-9b56-4b1d-bc14-622e6b909ae5)
 <img width="689" height="559" alt="Untitled263_20251213192801" src="https://github.com/user-attachments/assets/1d59edf3-aeed-44a1-98ca-de56e163aa37" />
 
